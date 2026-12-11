@@ -1,0 +1,135 @@
+.start {
+    background-image: url("index.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.start .box {
+    width: 400px;
+    margin: 150px auto;
+    padding: 40px;
+    text-align: center;
+    background-color: rgb(237, 146, 234);
+    border-radius: 15px;
+}
+
+.start h1 {
+    color: #040608;
+}
+
+.start button {
+    padding: 10px 25px;
+    background-color: #5e1d5c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+.start #btn:hover{
+    background-color: #310226;
+
+}
+
+
+.game {
+    background-image: url("game.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.game .box {
+    width: 500px;
+    margin: 130px auto;
+    padding: 40px;
+    text-align: center;
+    background-color: rgb(234, 164, 211);
+    border-radius: 15px;
+}
+
+.game h2 {
+    color: #5f0e39;
+}
+
+.game input {
+    padding: 10px;
+    width: 180px;
+}
+
+.game button {
+    padding: 10px 20px;
+    background-color: #a0007b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+.game #btn:hover{
+    background-color: #3e0230;
+
+}
+
+
+.lose {
+    background-image: url("lose.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.lose .box {
+    width: 400px;
+    margin: 150px auto;
+    padding: 40px;
+    text-align: center;
+    background-color: rgb(234, 164, 211);
+    border-radius: 15px;
+}
+
+.lose h1 {
+    color: #641152;
+}
+
+.lose button {
+    padding: 10px 25px;
+    background-color: #cf1b1b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+.lose #btn:hover{
+    background-color: #13010f;
+
+}
+
+
+.win {
+    background-image: url("win.jpg");
+    background-size: cover;
+    background-position: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.win .box {
+    width: 400px;
+    margin: 150px auto;
+    padding: 40px;
+    text-align: center;
+    background-color: rgb(234, 164, 211);
+    border-radius: 15px;
+}
+
+.win h1 {
+    color: #600b4b;
+}
+
+.win button {
+    padding: 10px 25px;
+    background-color: #cf1b1b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+.win #btn:hover{
+    background-color: #13010f;
+
+}
